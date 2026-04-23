@@ -1,0 +1,14 @@
+[
+    {
+        "categories":["travel"],
+        "created_at":"2020-01-05 13:42:19.576875",
+        "icon_url":"https://api.chucknorris.io/img/avatar/chuck-norris.png",
+        "id":"8l-mg2v1s-kz1p6uz5mdmg",
+        "updated_at":"2020-01-05 13:42:19.576875",
+        "url":"https://api.chucknorris.io/jokes/8l-mg2v1s-kz1p6uz5mdmg",
+        "value":"As an infant, Chuck Norris' parents gave him a toy hammer. He gave the world Stonehenge."
+    },
+    {"categories":[],"created_at":"2020-01-05 13:42:26.447675","icon_url":"https://api.chucknorris.io/img/avatar/chuck-norris.png","id":"V5dRp8d1S9WQrSZAfEA4Qg","updated_at":"2020-01-05 13:42:26.447675","url":"https://api.chucknorris.io/jokes/V5dRp8d1S9WQrSZAfEA4Qg","value":"The problem of illegal immigration can be dramatically curtailed, if we put Chuck Norris at the border."},
+    {"categories":["dev"],"created_at":"2020-01-05 13:42:19.104863","icon_url":"https://api.chucknorris.io/img/avatar/chuck-norris.png","id":"rmmcukl2t6sottj2rvuuvg","updated_at":"2020-01-05 13:42:19.104863","url":"https://api.chucknorris.io/jokes/rmmcukl2t6sottj2rvuuvg","value":"Chuck Norris can unit test entire applications with a single assert."},
+    {"categories":["money"],"created_at":"2020-01-05 13:42:26.447675","icon_url":"https://api.chucknorris.io/img/avatar/chuck-norris.png","id":"pIeNn_rzQ0OoO62HUVrfQw","updated_at":"2020-05-22 06:16:41.133769","url":"https://api.chucknorris.io/jokes/pIeNn_rzQ0OoO62HUVrfQw","value":"If Chuck Norris steals money from a bank, the owner of the bank gets arrested for not just giving Chuck Norris the money."}
+]
